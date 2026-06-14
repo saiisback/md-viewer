@@ -118,6 +118,39 @@ body {
   padding: 0;
 }
 
+.markdown-body pre:has(.mermaid-chart),
+.markdown-body pre:has(.mermaid-error) {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+}
+
+.mermaid-chart {
+  overflow-x: auto;
+  border: 1px solid #e5e5e5;
+  background: #ffffff;
+  padding: 1rem;
+}
+
+.mermaid-chart svg {
+  display: block;
+  height: auto;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.mermaid-loading {
+  border: 1px solid #e5e5e5;
+  color: #737373;
+  font-size: 0.9rem;
+  padding: 1rem;
+}
+
+.mermaid-error {
+  background: #fef2f2;
+  color: #991b1b;
+}
+
 .markdown-body table {
   border-collapse: collapse;
   display: block;
